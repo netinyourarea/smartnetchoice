@@ -1,0 +1,5 @@
+- [x] Establish telecom design tokens and shared navigation/footer.
+- [ ] Reduce the main navigation to five pages; fold company approach into About and FAQs into Contact, keeping legal pages in the footer.
+- [ ] Rebuild the visual direction with distinctive section layouts, a fresh telecom palette, and a single header action.
+- [ ] Add more relevant photos across the site, using a different image in every section and never reusing an image.
+- [ ] Verify navigation, forms, desktop/mobile layouts, tests, and preview diagnostics; commit the finished changes.
