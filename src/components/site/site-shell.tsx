@@ -81,7 +81,7 @@ function SiteFooter() {
           <div className="footer-brand">
             <BrandLockup footer />
             <p className="footer-description">
-              Independent guidance and informational support for internet, broadband, Wi-Fi and cable TV services.
+              Independent technical assistance for internet, Wi-Fi, router and cable TV problems.
             </p>
           </div>
           <div className="footer-column">

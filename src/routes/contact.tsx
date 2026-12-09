@@ -5,7 +5,7 @@ import { SiteFrame } from "@/components/site/site-shell";
 import { pageHead } from "@/components/site/site-meta";
 
 export const Route = createFileRoute("/contact")({
-  head: () => pageHead("Contact", "Contact SmartNet Choice, an independent third-party service assistance provider, for general guidance on internet and cable TV services."),
+  head: () => pageHead("Contact", "Call SmartNet Choice to speak with a support specialist about slow internet, Wi-Fi, router or cable TV problems."),
   component: ContactRoute,
 });
 

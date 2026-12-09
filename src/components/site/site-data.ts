@@ -19,4 +19,4 @@ export const NAVIGATION = [
 
 export const INTRO_DISCLAIMER = `${COMPANY.name} is an independent third-party service assistance provider. We are not affiliated with, authorized by, or endorsed by any internet, cable, or telecom service provider.`;
 
-export const FULL_DISCLAIMER = `${COMPANY.name} is an independent third-party service assistance provider. We are not affiliated with, authorized by, or endorsed by any internet, broadband, or cable TV service provider. Brand names, if mentioned, are used strictly for informational purposes only.`;
+export const FULL_DISCLAIMER = `${COMPANY.name} is an independent third-party service assistance provider offering technical assistance. We are not affiliated with, authorized by, or endorsed by any internet, broadband, or cable TV service provider. Brand names, if mentioned, are used strictly for informational purposes only.`;

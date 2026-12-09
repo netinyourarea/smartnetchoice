@@ -5,7 +5,7 @@ import { SiteFrame } from "@/components/site/site-shell";
 import { pageHead } from "@/components/site/site-meta";
 
 export const Route = createFileRoute("/cable-tv")({
-  head: () => pageHead("Cable TV services", "General informational support related to cable TV services from SmartNet Choice, an independent third-party service assistance provider."),
+  head: () => pageHead("Cable TV assistance", "Cable TV not working or signal problems? Speak with SmartNet Choice, an independent technical assistance provider, about troubleshooting options."),
   component: CableTvRoute,
 });
 

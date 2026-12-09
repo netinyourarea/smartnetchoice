@@ -68,16 +68,16 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
   head: () => ({
     meta: [
-      { title: "SmartNet Choice | Independent Internet & Cable Service Assistance" },
+      { title: "SmartNet Choice | Independent Internet, Wi-Fi & Cable Technical Assistance" },
       {
         name: "description",
-        content: "Independent Internet & Cable Service Assistance from SmartNet Choice, an independent third-party service assistance provider.",
+        content: "Get assistance with your internet, router & cable connection from SmartNet Choice, an independent technical assistance provider.",
       },
       { name: "author", content: "SmartNet Choice" },
       { property: "og:title", content: "SmartNet Choice | Independent Service Assistance" },
       {
         property: "og:description",
-        content: "Independent Internet & Cable Service Assistance from SmartNet Choice, an independent third-party service assistance provider.",
+        content: "Get assistance with your internet, router & cable connection from SmartNet Choice, an independent technical assistance provider.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

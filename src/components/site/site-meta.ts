@@ -1,7 +1,7 @@
 import { COMPANY } from "@/components/site/site-data";
 
 export function pageHead(page: string, description: string) {
-  const title = `${page} | ${COMPANY.name} — Internet & Cable TV`;
+  const title = `${page} | ${COMPANY.name} — Internet, Wi-Fi & Cable Assistance`;
 
   return {
     meta: [

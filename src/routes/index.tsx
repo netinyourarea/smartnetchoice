@@ -7,7 +7,7 @@ export const Route = createFileRoute("/")({
   head: () =>
     pageHead(
       "Home",
-      "Independent Internet & Cable Service Assistance. SmartNet Choice is an independent third-party service assistance provider offering general guidance.",
+      "Having internet or Wi-Fi problems? Get assistance with your internet, router & cable connection from SmartNet Choice, an independent third-party service assistance provider.",
     ),
   component: Index,
 });

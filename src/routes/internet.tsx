@@ -5,7 +5,7 @@ import { SiteFrame } from "@/components/site/site-shell";
 import { pageHead } from "@/components/site/site-meta";
 
 export const Route = createFileRoute("/internet")({
-  head: () => pageHead("Internet services", "General guidance and information about home internet and Wi-Fi from SmartNet Choice, an independent third-party service assistance provider."),
+  head: () => pageHead("Internet & Wi-Fi assistance", "Slow internet or Wi-Fi dropping? Speak with SmartNet Choice, an independent technical assistance provider, about troubleshooting options."),
   component: InternetRoute,
 });
 
